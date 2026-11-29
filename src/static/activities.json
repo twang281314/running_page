@@ -9854,5 +9854,21 @@
 "elevation_gain": 6.0,
 "source": "Garmin Connect",
 "streak": 1
+},
+{
+"run_id": 1795869231000,
+"name": "\u676d\u5dde\u5e02 \u6b65\u884c",
+"distance": 5541.41,
+"moving_time": "1:06:13.675000",
+"type": "Hike",
+"start_date": "2026-11-28 12:33:51",
+"start_date_local": "2026-11-28 20:33:51",
+"location_country": "\u4e34\u5e73\u533a\u6c11\u5175\u8bad\u7ec3\u57fa\u5730, 264, \u661f\u5149\u8857, \u4e34\u5e73\u8857\u9053, \u4e34\u5e73\u533a, \u676d\u5dde\u5e02, \u6d59\u6c5f\u7701, \u4e2d\u56fd",
+"summary_polyline": "qquxDsqb}UnFhDfAQ|@n@UrHl@`AzCF`I}BdBb@Bl@qB~Cd@|@bBKf@r@[`DyAhE|BfDe@vCzBfBd@hB~FnJtCE|A|@pAg@z@t@Va@i@_@ZOt@jC^k@s@IAv@r@@s@GFw@l@RIj@Y?MkBcA_@l@|@g@ZRzBiAbDVjAxAH@pA{@|Bj@Z?c@}Aq@k@gAyDaDyJqP}AcBoCuGuHgIcBTgVtMeDjBa@~@eP|IkC_AgDkJo@kDrAgA",
+"average_heartrate": 113.0,
+"average_speed": 1.2239999771118164,
+"elevation_gain": 66.0,
+"source": "Garmin Connect",
+"streak": 2
 }
 ]

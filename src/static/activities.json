@@ -9886,5 +9886,21 @@
 "elevation_gain": 279.0,
 "source": "Garmin Connect",
 "streak": 3
+},
+{
+"run_id": 1796044445000,
+"name": "\u676d\u5dde\u5e02 \u8dd1\u6b65",
+"distance": 5196.53,
+"moving_time": "0:41:45",
+"type": "Run",
+"start_date": "2026-11-30 13:14:05",
+"start_date_local": "2026-11-30 21:14:05",
+"location_country": "\u56de\u6536\u7bb1\u5230\u4e1c\u5317\u95e8, \u4e1c\u53a6\u00b7\u4e1c\u6e2f, \u4e34\u5e73\u8857\u9053, \u4e34\u5e73\u533a, \u676d\u5dde\u5e02, \u6d59\u6c5f\u7701, \u4e2d\u56fd",
+"summary_polyline": "kzvxDcz`}Un@AxBpJfP|^pFxNnHpNh@xC|EpL`F{GnEmDtJqKtKoNdQkNLsAgOoKcJuO}@u@wGiM}EuEoBaAyEmImHqJeDcK{@l@rCtJsCvB",
+"average_heartrate": 141.0,
+"average_speed": 2.065999984741211,
+"elevation_gain": 11.0,
+"source": "Garmin Connect",
+"streak": 4
 }
 ]
